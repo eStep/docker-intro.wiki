@@ -20,7 +20,7 @@
 * dockerised analysis (reproducing a paper or a pipeline)
 * [An introduction to Docker for reproducible research, with examples from the R environment](http://arxiv.org/abs/1410.0846)
 * [Using docker for reproducible computational publications](http://melissagymrek.com/science/2014/08/29/docker-reproducible-research.html)
-[Adventures in replicable scientific papers: Docker](http://ivory.idyll.org/blog/2015-docker-and-replicating-papers.html)
+* [Adventures in replicable scientific papers: Docker](http://ivory.idyll.org/blog/2015-docker-and-replicating-papers.html)
 
 # Useful links
 * [some docker and bio related ideas](https://docs.google.com/document/d/1XqY69A0DcAaTH4gv_czlXkT-p9QWKicn3xcJRPo-iSY/edit)
